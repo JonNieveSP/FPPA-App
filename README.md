@@ -1,41 +1,109 @@
-# 🎾 App FPPA · Federación de Pádel del Principado de Asturias
+# App Oficial FPPA — Federación de Pádel del Principado de Asturias
 
-Aplicación oficial para Android (**móvil y tablet**) pensada para jugadores federados, jueces-árbitros, técnicos y capitanes de equipo de la **FPPA**.
-
-### ⬇️ Descarga directa (última versión)
-
-👉 **[Descargar FPPA.apk (última versión)](https://github.com/JonNieveSP/FPPA-App/releases/latest/download/FPPA.apk)**
-
-*(O consulta el historial completo y notas de cada versión en la sección [Releases](https://github.com/JonNieveSP/FPPA-App/releases)).*
+Aplicación Android oficial para jugadores, capitanes, técnicos, árbitros y clubes de la **Federación de Pádel del Principado de Asturias (FPPA)**.
 
 ---
 
-### 📌 Qué incluye la app
+## Descarga directa (Android)
 
-- **🏆 Ligas por equipos:** calendarios, resultados con código de color, clasificaciones con zonas de Play-off y descenso, equipos, documentos, incidencias con filtros, **★ Mi equipo favorito** y **Acceso de capitanes** (plantilla, horarios, alineaciones y actas).
-- **📋 Herramientas de Capitán (Gestión de plantilla):** lista local de **Pendientes de alta** para jugadores rechazados por la FEP (con motivo exacto, reverificación automática y botón 1-clic *Reintentar alta*), **Libreta privada del capitán** (`Drive` / `Revés` / `Indistinto` + `Zurdo/a` + nota rápida en tu móvil) y aviso de cambios sin guardar en *Datos del equipo*.
-- **🎯 Torneos y cuadros:** buscador de pruebas, inscripciones abiertas con autorrelleno de licencia, calendario oficial y todos los cuadros (Absoluto, Menores, Veteranos, Mixto, Play-offs y Copas por equipos) con código de color por género.
-- **📊 Rankings FPPA:** Absoluto, Menores e historial de puntos.
-- **🪪 Mi Licencia:** buscador automático de nº de licencia por **DNI + fecha de nacimiento** (sin guardar tu DNI ni fecha), verificación de renovación, autodetección de categoría, historial de puntos, resumen en pista 2026, descarga de licencia, **alta/renovación para todos los estamentos** (Jugador/a, Juez-Árbitro, Técnico/a y Club/Equipo) y acceso al **Seguro Médico**.
-- **🧭 Menú «FPPA y Ajustes» (`☰` arriba):**
-  - 📰 **Noticias y Circulares oficiales** de `fppastur.com` adaptadas a móvil.
-  - 📘 **Reglamentos y Normativas oficiales** en PDF (Técnica 2027, Liga 2027, FIP y FEP).
-  - 📍 **Clubs federados de Asturias** con logos, buscador, filtros por localidad/pistas y botones directos para **Llamar**, **Correo** y **Cómo llegar (Maps)**.
-  - 🏥 **Seguro Médico y Accidente Deportivo** con llamada directa a **Urgencias ITEGRA (`960 99 28 40`)**, protocolo y póliza PDF.
-- **🎨 Tema Claro, Oscuro o Automático del sistema:** elige la apariencia que prefieras desde **Ajustes**, con tipografía Montserrat unificada en toda la aplicación.
-- **🔔 Alertas automáticas configurables:** avisos de nuevas inscripciones abiertas, noticias oficiales de `fppastur.com`, novedades de tu ★ equipo y recordatorios de capitán (con silencio nocturno 22:30–08:30 y botón de *Notificación de prueba*).
-- **🔒 Seguridad:** tu clave de capitán y número de licencia se almacenan cifrados en tu dispositivo mediante Android Keystore (AES-256), de forma independiente y sin copias en la nube.
-- **🔄 Actualizaciones integradas:** comprobación automática diaria en segundo plano (avisa incluso con la app cerrada) para descargar e instalar encima sin perder tus datos.
+> [!IMPORTANT]
+> ### Descargar última versión oficial (`v1.2`)
+>
+> **[Descargar FPPA.apk (Última versión)](https://github.com/JonNieveSP/FPPA-App/releases/latest/download/FPPA.apk)**
+>
+> **¿Es la primera vez que la instalas?** Android y Google Play Protect mostrarán dos avisos de seguridad completamente normales al no descargarse desde Play Store. **Sigue la [Guía visual de instalación paso a paso](#guía-visual-de-instalación-paso-a-paso) justo aquí debajo** — se hace en menos de 1 minuto.
 
 ---
 
-### 📲 Cómo instalar en Android
+## Guía visual de instalación paso a paso
 
-1. Pulsa el enlace **[Descargar FPPA.apk](https://github.com/JonNieveSP/FPPA-App/releases/latest/download/FPPA.apk)** desde tu móvil o tablet Android.
-2. Abre el archivo descargado y concede permiso para instalar aplicaciones si Android te lo solicita.
-3. *(Solo en la primera instalación)* Si aparece el aviso de Google Play Protect por ser descarga directa fuera de Play Store, pulsa **«Más detalles» → «Instalar de todas formas»** (o *«Enviar a analizar»*).
+> [!NOTE]
+> **¿Por qué aparecen avisos al instalarla?**
+> Esta app se distribuye directamente desde la FPPA sin pasar por Google Play Store. Por seguridad, Android pide **dos permisos la primera vez** (una para tu navegador/explorador de archivos y otra en Google Play Protect). Es totalmente normal y seguro: **a partir de esta instalación, las futuras actualizaciones se descargan e instalan con un solo toque desde dentro de la app**.
+
+### Paso 1 · Descargar y abrir el archivo `FPPA.apk`
+1. Pulsa el enlace **[Descargar FPPA.apk](https://github.com/JonNieveSP/FPPA-App/releases/latest/download/FPPA.apk)** desde el móvil o tablet.
+2. Si el navegador dice *"Es posible que el archivo sea dañino"*, pulsa **Descargar de todos modos**.
+3. Cuando termine, toca el archivo **`FPPA.apk`** en la notificación de descarga (o en tu carpeta **Descargas / Archivos**).
 
 ---
 
-### 💬 Soporte y sugerencias
-Puedes enviar errores o propuestas directamente desde **FPPA y Ajustes (`☰`) → Sugerencias y soporte** dentro de la app, o escribiendo a **liga@fppastur.com**.
+### Paso 2 · Permitir instalar desde orígenes desconocidos
+Por defecto, el navegador o el explorador de archivos bloquea la instalación de apps externas la primera vez:
+
+1. Si aparece la ventana **"Por seguridad"**, pulsa **`Ajustes`** *(rodeado en naranja)*.
+2. En la pantalla siguiente, activa el interruptor **`Permitir desde esta fuente`** *(rodeado en naranja)* y pulsa **volver atrás (`←`)**.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/guia-instalacion/paso1-origenes-ajustes.jpg" width="290" alt="Paso 1: Pulsar Ajustes en el aviso de seguridad de Android" />
+      <br />
+      <strong>1. Pulsa «Ajustes»</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/guia-instalacion/paso2-permitir-fuente.jpg" width="290" alt="Paso 2: Activar Permitir desde esta fuente" />
+      <br />
+      <strong>2. Activa «Permitir desde esta fuente» y vuelve atrás</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Paso 3 · Saltar el aviso de Google Play Protect
+A continuación, Google Play Protect puede mostrar la ventana **"Aplicación bloqueada para proteger tu dispositivo"** porque no reconoce la firma de una app fuera de Play Store:
+
+> [!WARNING]
+> **¡NO pulses el botón grande «Entendido»!** Si pulsas *Entendido* se cancela la instalación. Sigue exactamente las 2 imágenes:
+
+1. Pulsa en el texto **`Más detalles ∨`** *(rodeado en naranja en la izquierda)*.
+2. Se abrirá el texto inferior: pulsa en **`Instalar de todas formas`** *(rodeado en naranja en la derecha)*.
+3. Espera unos segundos y pulsa **Abrir**. ¡Ya tienes la App oficial de la **FPPA** instalada!
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/guia-instalacion/paso3-play-protect-detalles.png" width="290" alt="Paso 3: Pulsar Más detalles en Google Play Protect" />
+      <br />
+      <strong>3. Pulsa «Más detalles ∨»</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/guia-instalacion/paso4-play-protect-instalar.png" width="290" alt="Paso 4: Pulsar Instalar de todas formas" />
+      <br />
+      <strong>4. Pulsa «Instalar de todas formas»</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Novedades de la versión `v1.2`
+
+- **Nueva pestaña `Noticias` con insignia numérica:** acceso directo en la barra inferior con contador de noticias y circulares nuevas sin leer (`1`, `2`, …, `9+`) y cambio rápido arriba entre **Noticias** y **Circulares**.
+- **Lector individual de Noticias y Circulares reparado y renovado:** ahora abre cada noticia o circular completa con foto original, texto limpio en Modo Claro y Oscuro, diseño adaptado a teléfono y tablet, y documentos PDF adjuntos en tarjetas limpias.
+- **Nueva pestaña `Perfil` + tarjeta `★ Mi equipo`:** accesos directos en un toque a **Ficha**, **Clasificación** y **Partidos** de tus equipos favoritos, y botones de licencia reorganizados en 2 filas para que no se corten en pantallas estrechas.
+- **Varios equipos favoritos y autocarga inteligente:** marca más de un equipo con `★` (incluso si un equipo Masculino y otro Femenino comparten el mismo nombre, sin mezclarse); tu **equipo principal** carga automáticamente su categoría/grupo al abrir Clasificación y Calendario.
+- **Modo Claro por defecto y corrección en Xiaomi/MIUI:** tema inicializado antes de arrancar la app para evitar mezclas de colores Claro/Oscuro al instalar (siguen disponibles **Modo Oscuro** y **Sistema** en `☰ Ajustes`).
+- **Buscador de licencia por DNI más rápido:** campos directos **Día / Mes / Año** con salto automático y máxima legibilidad en ambos temas.
+- **Verificación real de licencia renovada 2027:** comprobación directa contra la renovación oficial de la temporada actual tanto en **Mi Perfil** como en **Pendientes de alta** de capitanes.
+- **Notas de actualización más limpias:** el aviso de nueva versión muestra las novedades formateadas en lista desplazable.
+
+---
+
+## Qué incluye la app FPPA
+
+- **5 pestañas principales:** `Ligas` · `Torneos` · `Ranking` · `Noticias` · `Perfil`.
+- **Ligas por equipos:** clasificaciones con zonas de Play-off y descenso, calendarios, incidencias con filtros y multi-favoritos (`★`) con autocarga de tu grupo.
+- **Torneos y Ranking:** calendario oficial, pruebas abiertas, cuadros, resultados y rankings oficiales (Absoluto, Menores y Liga).
+- **Noticias y Circulares oficiales:** actualidad en tiempo real de `fppastur.com` con insignia de novedades sin leer y lector adaptado a Claro/Oscuro.
+- **Mi Perfil y Licencia:** guarda tu licencia (o encuéntrala con tu DNI), comprueba tu estado real 2027, descarga tu carnet PDF, accede a tu historial y tramita renovaciones de **Jugador/a, Juez-Árbitro, Técnico/a o Club**.
+- **Utilidades FPPA (`☰`):** Reglamentos y Normativas, directorio de Clubs federados (con logos, llamar, correo y cómo llegar en Maps) y Seguro Médico / Accidente deportivo (ITEGRA).
+- **Herramientas para Capitanes:** acceso cifrado AES-256, gestión de plantilla con semáforo verde, bloque *Pendientes de alta* con reverificación real 2027, libreta privada local (`Drive / Revés / Indistinto / Zurdo`) y aviso de cambios sin guardar.
+- **Alertas y actualizaciones automáticas:** avisos de inscripciones, noticias, tu equipo, capitanes y nuevas versiones de la app con descarga e instalación directa sin perder datos.
+
+---
+
+## Soporte y sugerencias
+
+Desde dentro de la propia app puedes escribir directamente al equipo de la FPPA en **`☰ → Sugerencias y soporte`** (incluso adjuntando hasta 3 capturas de pantalla), o por correo a `liga@fppastur.com`.
